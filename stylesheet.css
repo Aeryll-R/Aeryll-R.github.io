@@ -432,3 +432,31 @@ footer p {
 .cert-badge {
     margin-bottom: 0.5rem;
 }
+
+
+.proj-body {
+  position: relative;
+}
+
+.qr-box {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #ffffff;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid var(--pink-primary);
+  box-shadow: 0 4px 12px rgba(214, 90, 110, 0.2);
+}
+
+.qr-box img {
+  display: block;
+  width: 60px;
+  height: 60px;
+}
+
+.proj-badge,
+.proj-title,
+.proj-tagline {
+  max-width: calc(100% - 90px);
+}
